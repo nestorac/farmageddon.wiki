@@ -1,7 +1,9 @@
 # Features
 
-Movement is not limited, there are no cells, you can move an amount of meters.
-We need some luck, but not not too much. The game implements some randomness.
+* Movement is not limited, there are no cells, you can move an amount of meters.
+* We need some luck, but not not too much. The game implements some randomness.
+* Units have parameters (strenght, accuracy, etc.).
+* Units cost some amount of points.
 
 # Before the match starts
 
