@@ -13,8 +13,9 @@
 
 1. Choose how many players will participate
 1. Choose how many points can you (both) spend
-1. Choose what formations you both want, each formation is composed by many units, privately
-1. Deploy the units, one unit a time
+1. Choose what formations you both want, each formation is composed by many units, privately.
+1. The number of units in each formation can be chosen from a fixed number, like 10, 20, 30, but not 13, and we can also choose the shape of the formation, like squared, rectangle, triangle...
+1. Deploy the units, one unit a time.
 
 # Game Play Loop
 
