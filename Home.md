@@ -1,3 +1,7 @@
+# Features
+
+Movement is not limited, there are no cells, you can move an amount of meters.
+
 # Before the match starts
 
 1. Choose how many players will participate
