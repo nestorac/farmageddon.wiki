@@ -13,7 +13,7 @@
 
 1. Choose how many players will participate
 1. Choose how many points can you (both) spend
-1. Choose what units do you both want, privately
+1. Choose what formations you both want, each formation is composed by many units, privately
 1. Deploy the units, one unit a time
 
 # Game Play Loop
