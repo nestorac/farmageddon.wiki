@@ -5,6 +5,10 @@
 * Units have parameters (strenght, accuracy, etc.).
 * Units cost some amount of points.
 
+# Decisions to make
+
+* Which era is represented in the game?
+
 # Before the match starts
 
 1. Choose how many players will participate
