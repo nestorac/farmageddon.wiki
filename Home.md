@@ -1,5 +1,6 @@
 # Before the match starts
 
+1. Choose how many players will participate
 1. Choose how many points can you (both) spend
 1. Choose what units do you both want, privately
 1. Deploy the units, one unit a time
