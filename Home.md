@@ -13,6 +13,6 @@ Movement is not limited, there are no cells, you can move an amount of meters.
 
 1. Analyse the current position
   1. Help the players make the best decisions, using some tools
-1. Attack
 1. Move units
+1. Attack
 1. End turn
