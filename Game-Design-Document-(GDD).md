@@ -28,9 +28,18 @@ It's funny, with a simple gameplay.
 
 ### What is the main mechanic?
 
-There are actions: attack, move, defend, and others.
+* Turn-based.
+* Not grid-based, the game accepts all possible positions for each unit.
+* Hit, miss, and critical chance.
+* Unit formation is fundamental in how combat plays.
+* Some randomness.
 
+This game has four factions.
 
 ### What is the theme?
+
+Game identity. Not clear. Beautiful. Gods. Ancient Greece, classic Rome. Coherence.
+
+Animals: pigs, ducks, ... Each faction has it's own characteristics: exclusive units, different . We don't want anthropomorphic animals, but we want to make animals behave like humans, with adapted weapons. It should be fun.
 
 ### How large is the scope?
