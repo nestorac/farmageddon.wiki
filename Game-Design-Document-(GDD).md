@@ -40,6 +40,6 @@ This game has four factions.
 
 Game identity. Not clear. Beautiful. Gods. Ancient Greece, classic Rome. Coherence.
 
-Animals: pigs, ducks, ... Each faction has it's own characteristics: exclusive units, different . We don't want anthropomorphic animals, but we want to make animals behave like humans, with adapted weapons. It should be fun.
+Animals: pigs, ducks, squirrels ... Each faction has it's own characteristics: exclusive units, different . We don't want anthropomorphic animals, but we want to make animals behave like humans, with adapted weapons. It should be fun.
 
 ### How large is the scope?
