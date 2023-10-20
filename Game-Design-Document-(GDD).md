@@ -8,19 +8,28 @@ Turn based strategy game. The gameplay is based on layers, where the armies inte
 
 ### What is the genre?
 
-Strategy.
+Turn Based Strategy (TBS).
 
 ## Style
 
 ### What is the visual style?
 
+Cartoon. Cell Shading.
+
 ### Is the game going to be 2D or 3D?
 
+3D.
+
 ### What is the game flow and feel like?
+
+It's funny, with a simple gameplay.
 
 ## Features
 
 ### What is the main mechanic?
+
+There are actions: attack, move, defend, and others.
+
 
 ### What is the theme?
 
