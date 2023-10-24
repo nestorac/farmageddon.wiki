@@ -33,6 +33,7 @@ It's funny, with a simple gameplay.
 * Hit, miss, and critical chance.
 * Unit formation is fundamental in how combat plays.
 * Some randomness.
+* Turns and actions can be undone.
 
 This game has four factions.
 
