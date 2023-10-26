@@ -34,6 +34,7 @@ It's funny, with a simple gameplay.
 * Unit formation is fundamental in how combat plays.
 * Some randomness.
 * Turns and actions can be undone.
+* From the beginning, the game tends to be balanced, but, as the game continues, the balance slowly tends to fall to one side. Let's say, the beginning is slow, but the game gets faster, turn by turn.
 
 This game has four factions.
 
