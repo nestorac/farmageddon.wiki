@@ -1,3 +1,7 @@
+# TODO
+
+* We have to state clear that the basic unit in this game is a formation, containing many units.
+
 # Features
 
 * Movement is not limited, there are no cells, you can move an amount of meters.
