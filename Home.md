@@ -21,6 +21,7 @@
 
 1. Analyse the current position
   1. Help the players make the best decisions, using some tools
+1. Play cards
 1. Move units
 1. Attack
 1. End turn
