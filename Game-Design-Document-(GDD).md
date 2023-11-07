@@ -41,6 +41,10 @@ It's funny, with a simple gameplay.
   * We can discard as many cards as we like.
   * We still need to talk about how discarding cards will work and how many cards. Freddy proposes a maximum of 5 cards in a hand, needing to discard at least two to have three cards.
   * The algorithm will select cards that are useful for each player against the other. We want to increase unbalance as the game goes on.
+  * There will be random natural disasters like tsunamis, volcanos, meteors...
+  * We should be able to choose victory conditions before we start (but they could change somehow, nothing is for sure in this game).
+  * Sometimes magic potions appear randomly, if we capture them moving a unit above. They have (sometimes unpredictable) effects.
+  * We should include a timer, like in chess.
 
 This game has four factions.
 
