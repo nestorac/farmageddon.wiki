@@ -74,6 +74,13 @@ The eras of cartoons are typically classified as follows:
 
 (We should define technologies through the different eras)
 
+### Eras' characteristics
+
+1. **Early foundations:** Gloves, b/w, low fps, no sound...
+2. **Classic Era:** Color (worn), TV, sound, long films...
+3. **Modern Age:** 3D animation, CGI, complexity...
+4. **Anime:** cell shading, fast movement, heroes, big eyes, colourful, young characters...
+
 # Units
 
 We should define different units, the basics and tags that modify their stats.
