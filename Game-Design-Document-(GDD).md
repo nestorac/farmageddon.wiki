@@ -28,7 +28,7 @@ It's funny, with a simple gameplay.
 
 ### What is the main mechanic?
 
-* There is MAGIC.
+* There is **MAGIC**.
 * Turn-based.
 * Not grid-based, the game accepts all possible positions for each unit.
 * Hit, miss, and critical chance.
