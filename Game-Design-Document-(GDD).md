@@ -63,13 +63,10 @@ The eras of cartoons are typically classified as follows:
 
 (simplify, up to four/five eras)
 
-1. **Silent Era:** Beginnings until the late 1920s. Characterized by silent cartoons, such as the early works of Walt Disney and Max Fleischer.
-2. **Golden Age:** 1930s to the mid-1950s. Marked by the popularity of iconic characters like Mickey Mouse, Bugs Bunny, and Popeye, as well as the first animated feature films like "Snow White and the Seven Dwarfs."
-3. **Silver Age:** Late 1950s to the 1960s. Characterized by the introduction of new characters and styles, such as Chuck Jones' Looney Tunes and the emergence of animated TV shows.
-4. **Bronze Age:** 1970s to early 1980s. A period of experimentation with styles and formats, including the rise of Japanese animation (anime) in the West.
-5. **Renaissance Era:** Late 1980s to early 2000s. A resurgence of animated films with successes like "The Little Mermaid," "The Lion King," and "Beauty and the Beast."
-6. **Digital Age:** Early 2000s to 2015. Increased use of computer animation and the expansion of animation on online streaming platforms.
-7. **Decadence** From 2015 to the present. Politics rule culture, resulting in an era of cultural decadence. Radical feminism, polygamy, multirracism...
+1. **Silent/Golden Era:** Beginnings until the late 1920s. Characterized by silent cartoons, such as the early works of Walt Disney and Max Fleischer. / 1930s to the mid-1950s. Marked by the popularity of iconic characters like Mickey Mouse, Bugs Bunny, and Popeye, as well as the first animated feature films like "Snow White and the Seven Dwarfs."
+1. **Silver/Bronze Age:** Late 1950s to the 1960s. Characterized by the introduction of new characters and styles, such as Chuck Jones' Looney Tunes and the emergence of animated TV shows. / 1970s to early 1980s. A period of experimentation with styles and formats, including the rise of Japanese animation (anime) in the West.
+1. **Renaissance/Digital Era:** Late 1980s to early 2000s. A resurgence of animated films with successes like "The Little Mermaid," "The Lion King," and "Beauty and the Beast." / Early 2000s to 2015. Increased use of computer animation and the expansion of animation on online streaming platforms.
+1. **Decadence** From 2015 to the present. Politics rule culture, resulting in an era of cultural decadence. Radical feminism, polygamy, multirracism...
 
 # Units
 
