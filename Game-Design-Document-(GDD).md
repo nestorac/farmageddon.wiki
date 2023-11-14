@@ -36,7 +36,7 @@ It's funny, with a simple gameplay.
 * Some randomness.
 * Turns and actions can be undone.
 * From the beginning, the game tends to be balanced, but, as the game continues, the balance slowly tends to fall to one side. Let's say, the beginning is slow, but the game gets faster, turn by turn.
-* We use cards to make the natural balance of the game more unstable with each turn.
+* We use **cards** to make the natural balance of the game more unstable with each turn.
   * We start with three cards, then we earn one card each turn.
   * We can use as many cards as we want in each turn, but remember, we only receive one card in each turn.
   * We can discard as many cards as we like.
