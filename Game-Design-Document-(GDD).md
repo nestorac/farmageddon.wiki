@@ -62,17 +62,29 @@ The eras of cartoons are typically classified as follows:
 6. **Digital Age:** Early 2000s to 2015. Increased use of computer animation and the expansion of animation on online streaming platforms.
 7. **Decadence** From 2015 to the present. Politics rule culture, resulting in an era of cultural decadence. Radical feminism, polygamy, multirracism...
 
-## Units
+# Units
 
 We should define different units, the basics and tags that modify their stats.
 
 For example, chivalry modifies the basic unit so it runs faster.
 
+# Stats
+
+* Speed
+* Attack
+* Defense
+
 ## Stats modifiers
 
 ### Permanent modifiers
 
+* Chivalry: double the speed.
+* Archers: attack at distance.
+
 ### Temporal modifiers
+
+* Confused
+* Poisoned
 
 ### What is the theme?
 
