@@ -70,6 +70,10 @@ The eras of cartoons are typically classified as follows:
 1. **Modern Age (1970s-2014):** The Modern Age encompasses a diverse range of developments in animation. The 1970s and early 1980s saw experimentation with different artistic styles, including the influence of Japanese anime. The late 1980s to the early 2000s marked a renaissance in animated filmmaking with critically acclaimed and commercially successful movies. The advent of the digital age in the early 2000s brought about a significant shift, with a widespread adoption of computer animation techniques and the proliferation of animated content on online platforms, revolutionizing the way audiences consume animated media. This period reflects a continuous evolution and adaptation of animation to new technologies and storytelling trends.
 1. **Decadence of occidental animation and anime (2015-present):** Politics rule culture, resulting in an era of cultural decadence. Radical feminism, polygamy, multirracism... People start watching japanese anime.
 
+## Technologies
+
+(We should define technologies through the different eras)
+
 # Units
 
 We should define different units, the basics and tags that modify their stats.
