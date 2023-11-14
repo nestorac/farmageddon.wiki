@@ -6,6 +6,8 @@
 
 Turn based strategy game. The gameplay is based on layers, where the armies interact between them. We have four layers: underground, ground, sky and space. Some units can interact between layers, helping or attacking, for example, some flying units in the sky layer can attack units placed on the ground (layer). It should be fun, not realistic. The game has a cartoon funny aesthetic, a clear and original identity, like Worms.
 
+We need coherence, respect an internal logic.
+
 ### What is the genre?
 
 Turn Based Strategy (TBS).
@@ -47,6 +49,7 @@ It's funny, with a simple gameplay.
 * Sometimes magic potions appear randomly, if we capture them moving a unit above. They have (sometimes unpredictable) effects.
 * We should include a timer, like in chess.
 * In the map, there are some areas that can be captured. Each turn that the area is captured, your units will get a buff. While the area is captured by a unit, this unit's members are divided by half.
+* There are some stars in space layer that sometimes fall and leave a useful object on the ground.
 
 ### Victory conditions
 
