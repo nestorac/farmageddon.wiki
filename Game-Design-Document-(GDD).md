@@ -86,6 +86,10 @@ For example, chivalry modifies the basic unit so it runs faster.
 * Confused
 * Poisoned
 
+## Terrains
+
+Some terrains give different benefits to the units on them. For example, a hill can give advantage to the archers and be easier to defend. They can also be difficult to surpass.
+
 ### What is the theme?
 
 Game identity. Not clear. Beautiful. Gods. Ancient Greece, classic Rome. Coherence.
