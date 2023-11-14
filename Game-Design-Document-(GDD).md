@@ -93,3 +93,11 @@ Game identity. Not clear. Beautiful. Gods. Ancient Greece, classic Rome. Coheren
 Animals: pigs, ducks, squirrels, penguins (or dolphins) ... Each faction has it's own characteristics: exclusive units, different . We don't want anthropomorphic animals, but we want to make animals behave like humans, with adapted weapons. It should be fun.
 
 ### How large is the scope?
+
+# Goals, victory conditions
+
+We can select one or as more as we like.
+
+* Kill all the enemies. (by default)
+* Control some areas.
+* Have more points of troops.
