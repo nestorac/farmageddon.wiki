@@ -60,7 +60,13 @@ The eras of cartoons are typically classified as follows:
 4. **Bronze Age:** 1970s to early 1980s. A period of experimentation with styles and formats, including the rise of Japanese animation (anime) in the West.
 5. **Renaissance Era:** Late 1980s to early 2000s. A resurgence of animated films with successes like "The Little Mermaid," "The Lion King," and "Beauty and the Beast."
 6. **Digital Age:** Early 2000s to 2015. Increased use of computer animation and the expansion of animation on online streaming platforms.
-7. **Decadence** From 2015 to the present. Politics rule culture, resulting in an era of cultural decadence.
+7. **Decadence** From 2015 to the present. Politics rule culture, resulting in an era of cultural decadence. Radical feminism, polygamy, multirracism...
+
+## Units
+
+We should define different units, the basics and tags that modify their stats.
+
+For example, chivalry modifies the basic unit so it runs faster.
 
 ### What is the theme?
 
