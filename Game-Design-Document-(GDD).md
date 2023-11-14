@@ -68,6 +68,12 @@ We should define different units, the basics and tags that modify their stats.
 
 For example, chivalry modifies the basic unit so it runs faster.
 
+## Stats modifiers
+
+### Permanent modifiers
+
+### Temporal modifiers
+
 ### What is the theme?
 
 Game identity. Not clear. Beautiful. Gods. Ancient Greece, classic Rome. Coherence.
