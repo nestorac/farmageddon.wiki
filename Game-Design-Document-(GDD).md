@@ -61,7 +61,7 @@ Certainly! Here is the translation of the previous message into English:
 
 The eras of cartoons are typically classified as follows:
 
-(simplify, up to four/five eras)
+(remake this)
 
 1. **Silent/Golden Era:** Beginnings until the late 1920s. Characterized by silent cartoons, such as the early works of Walt Disney and Max Fleischer. / 1930s to the mid-1950s. Marked by the popularity of iconic characters like Mickey Mouse, Bugs Bunny, and Popeye, as well as the first animated feature films like "Snow White and the Seven Dwarfs."
 1. **Silver/Bronze Age:** Late 1950s to the 1960s. Characterized by the introduction of new characters and styles, such as Chuck Jones' Looney Tunes and the emergence of animated TV shows. / 1970s to early 1980s. A period of experimentation with styles and formats, including the rise of Japanese animation (anime) in the West.
