@@ -28,6 +28,7 @@ It's funny, with a simple gameplay.
 
 ### What is the main mechanic?
 
+* There is MAGIC.
 * Turn-based.
 * Not grid-based, the game accepts all possible positions for each unit.
 * Hit, miss, and critical chance.
@@ -59,6 +60,8 @@ This game has four factions.
 Certainly! Here is the translation of the previous message into English:
 
 The eras of cartoons are typically classified as follows:
+
+(simplify, up to four/five eras)
 
 1. **Silent Era:** Beginnings until the late 1920s. Characterized by silent cartoons, such as the early works of Walt Disney and Max Fleischer.
 2. **Golden Age:** 1930s to the mid-1950s. Marked by the popularity of iconic characters like Mickey Mouse, Bugs Bunny, and Popeye, as well as the first animated feature films like "Snow White and the Seven Dwarfs."
