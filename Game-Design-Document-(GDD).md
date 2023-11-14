@@ -63,10 +63,12 @@ The eras of cartoons are typically classified as follows:
 
 (remake this)
 
-1. **Silent/Golden Era:** Beginnings until the late 1920s. Characterized by silent cartoons, such as the early works of Walt Disney and Max Fleischer. / 1930s to the mid-1950s. Marked by the popularity of iconic characters like Mickey Mouse, Bugs Bunny, and Popeye, as well as the first animated feature films like "Snow White and the Seven Dwarfs."
-1. **Silver/Bronze Age:** Late 1950s to the 1960s. Characterized by the introduction of new characters and styles, such as Chuck Jones' Looney Tunes and the emergence of animated TV shows. / 1970s to early 1980s. A period of experimentation with styles and formats, including the rise of Japanese animation (anime) in the West.
-1. **Renaissance/Digital Era:** Late 1980s to early 2000s. A resurgence of animated films with successes like "The Little Mermaid," "The Lion King," and "Beauty and the Beast." / Early 2000s to 2015. Increased use of computer animation and the expansion of animation on online streaming platforms.
-1. **Decadence** From 2015 to the present. Politics rule culture, resulting in an era of cultural decadence. Radical feminism, polygamy, multirracism...
+1. **Early Foundations (1900s-1920s):** This era represents the formative years of animation, marked by the creation of silent animated shorts. Pioneers like Walt Disney and Max Fleischer experimented with the medium, laying the groundwork for the art form. The focus was on developing the basic techniques of animation and exploring the potential for storytelling through moving images.
+
+1. **Classic Era (1930s-1960s):** The Classic Era is characterized by the emergence of iconic characters such as Mickey Mouse, Bugs Bunny, and Popeye. This period saw the transition from silent shorts to synchronized sound and witnessed the production of the first full-length animated feature films like "Snow White and the Seven Dwarfs." Additionally, animated content expanded onto television, becoming a staple in households and introducing new characters and storytelling formats.
+
+1. **Modern Age (1970s-2014):** The Modern Age encompasses a diverse range of developments in animation. The 1970s and early 1980s saw experimentation with different artistic styles, including the influence of Japanese anime. The late 1980s to the early 2000s marked a renaissance in animated filmmaking with critically acclaimed and commercially successful movies. The advent of the digital age in the early 2000s brought about a significant shift, with a widespread adoption of computer animation techniques and the proliferation of animated content on online platforms, revolutionizing the way audiences consume animated media. This period reflects a continuous evolution and adaptation of animation to new technologies and storytelling trends.
+1. **Decadence (2015-present):** Politics rule culture, resulting in an era of cultural decadence. Radical feminism, polygamy, multirracism...
 
 # Units
 
