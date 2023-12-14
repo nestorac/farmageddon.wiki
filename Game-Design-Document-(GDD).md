@@ -50,7 +50,9 @@ It's funny, with a simple gameplay.
 * We should include a timer, like in chess.
 * In the map, there are some areas that can be captured. Each turn that the area is captured, your units will get a buff. While the area is captured by a unit, this unit's members are divided by half.
 * There are some stars in space layer that sometimes fall and leave a useful object on the ground.
-
+* Difficulty can be adjusted with "entropy" parameter.
+* "Good" factions build, "bad" factions destroy. As an extreme, when everything is destroyed, the bad ones win. When destruction stops, the good ones win.
+ 
 ### Victory conditions
 
 * Default victory condition. Destroy the enemy.
