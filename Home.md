@@ -8,6 +8,7 @@
 * We need some luck, but not not too much. The game implements some randomness.
 * Units have parameters (strenght, accuracy, etc.).
 * Units cost some amount of points.
+* Movements and actions can be reversed, in the same turn (Ctrl+Z)
 
 # Decisions to make
 
