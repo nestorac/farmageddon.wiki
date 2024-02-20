@@ -12,4 +12,4 @@ The fact that we want to command some orders in a row, makes it necessary to pla
 
 If we charge a unit that is facing us, the attack is normal. If we attack it from one side, the damage doubles. If we attack from the back, damage is multiplied by four.
 
-Some units may have special bonuses or penalties against some others.
+Some units may have special bonuses or penalties against some others. (move to the proper place)
