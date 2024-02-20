@@ -1,4 +1,4 @@
-# Battle phases
+# Battle phases (move this to GDD)
 
 Previous: deployment
 
