@@ -73,7 +73,7 @@ The eras of cartoons are typically classified as follows:
 1. **Classic Era (1930s-1960s):** The Classic Era is characterized by the emergence of iconic characters such as Mickey Mouse, Bugs Bunny, and Popeye. This period saw the transition from silent shorts to synchronized sound and witnessed the production of the first full-length animated feature films like "Snow White and the Seven Dwarfs." Additionally, animated content expanded onto television, becoming a staple in households and introducing new characters and storytelling formats.
 
 1. **Modern Age (1970s-2014):** The Modern Age encompasses a diverse range of developments in animation. The 1970s and early 1980s saw experimentation with different artistic styles, including the influence of Japanese anime. The late 1980s to the early 2000s marked a renaissance in animated filmmaking with critically acclaimed and commercially successful movies. The advent of the digital age in the early 2000s brought about a significant shift, with a widespread adoption of computer animation techniques and the proliferation of animated content on online platforms, revolutionizing the way audiences consume animated media. This period reflects a continuous evolution and adaptation of animation to new technologies and storytelling trends.
-1. **Decadence of occidental animation and anime (2015-present):** Politics rule culture, resulting in an era of cultural decadence. Radical feminism, polygamy, multirracism... People start watching japanese anime.
+1. **Decadence of occidental animation and anime (2015-present):** Politics rule culture, resulting in an era of cultural decadence. Radical feminism, censorship, cancel culture. People start watching japanese anime.
 
 ## Technologies
 
