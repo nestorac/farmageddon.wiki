@@ -28,6 +28,8 @@ It's funny, with a simple gameplay.
 
 ## Features
 
+* Localization: translation.
+
 ### What is the main mechanic?
 
 * There is **MAGIC**.
