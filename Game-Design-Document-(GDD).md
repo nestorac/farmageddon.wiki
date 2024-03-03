@@ -131,3 +131,7 @@ We can select one or as more as we like.
 * Kill all the enemies. We have infinite turns. (by default)
 * Control some areas. We should define a limit of turns.
 * Have more points of troops. We can define the limit of turns.
+
+# Constraints
+
+* Duration: 20min (the less, the better)
