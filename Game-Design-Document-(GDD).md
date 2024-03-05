@@ -135,3 +135,12 @@ We can select one or as more as we like.
 # Constraints
 
 * Duration: 20min (the less, the better)
+
+# Turn steps, phases
+
+1. We declare movements.
+1. We declare charges.
+1. We declare magic attacks.
+1. The game executes movements
+1. The game executes charges.
+1. The game executes magic attacks.
