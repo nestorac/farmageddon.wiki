@@ -162,6 +162,8 @@ Unit menu. Is it necessary or convenient?
 
 * Fear level (psychology)
 * Fatigue
+* Stunt
+* Poison
 
 # Misc.
 
