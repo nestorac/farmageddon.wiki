@@ -150,5 +150,12 @@ Unit menu. Is it necessary or convenient?
 
 # Unit's parameters
 
+## Fixed
+
+* Strength
+* Movement
+
+## Status ailment
+
 * Fear level (psychology)
 * Fatigue
