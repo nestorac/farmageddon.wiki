@@ -143,3 +143,12 @@ We can select one or as more as we like.
     * We declare charges.
     * We declare magic attacks.
 1. Execution phase (we execute all the commands in the order specified by the player)
+
+# Decisions to make
+
+Unit menu. Is it necessary or convenient?
+
+# Unit's parameters
+
+* Fear level (psychology)
+* Fatigue
