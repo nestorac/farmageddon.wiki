@@ -152,7 +152,9 @@ Unit menu. Is it necessary or convenient?
 
 ## Fixed
 
-* Strength (melee, distance)
+* Strength (melee)
+* Dexterity (bow)
+* Intelligence (magic)
 * Defense
 * Movement
 
@@ -160,3 +162,7 @@ Unit menu. Is it necessary or convenient?
 
 * Fear level (psychology)
 * Fatigue
+
+# Misc.
+
+There must be units that can heal other units.
