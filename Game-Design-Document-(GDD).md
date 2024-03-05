@@ -138,11 +138,8 @@ We can select one or as more as we like.
 
 # Turn steps, phases
 
-1. Commands phase
-    1. We declare movements.
-    1. We declare charges.
-    1. We declare magic attacks.
-1. Execution phase
-    1. The game executes movements
-    1. The game executes charges.
-    1. The game executes magic attacks.
+1. Commands phase (we queue all the commands, first to last)
+    * We declare movements.
+    * We declare charges.
+    * We declare magic attacks.
+1. Execution phase (we execute all the commands in the order specified by the player)
