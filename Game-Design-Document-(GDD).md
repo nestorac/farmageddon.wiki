@@ -152,7 +152,8 @@ Unit menu. Is it necessary or convenient?
 
 ## Fixed
 
-* Strength
+* Strength (melee, distance)
+* Defense
 * Movement
 
 ## Status ailment
