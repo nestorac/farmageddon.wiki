@@ -49,7 +49,7 @@ It's funny, with a simple gameplay.
 * There will be random natural disasters like tsunamis, volcanoes, meteors...
 * We should be able to choose victory conditions before we start (but they could change somehow, nothing is for sure in this game).
 * Sometimes magic potions appear randomly, if we capture them moving a unit above. They have (sometimes unpredictable) effects.
-* We should include a timer, like in chess.
+* **We should include a timer, like in chess.**
 * In the map, there are some areas that can be captured. Each turn that the area is captured, your units will get a buff. While the area is captured by a unit, this unit's members are divided by half.
 * There are some stars in space layer that sometimes fall and leave a useful object on the ground.
 * Difficulty can be adjusted with "entropy" parameter.
