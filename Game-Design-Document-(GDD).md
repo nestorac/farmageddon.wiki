@@ -56,6 +56,9 @@ It's funny, with a simple gameplay.
 * "Good" factions build, "bad" factions destroy. As an extreme, when everything is destroyed, the bad ones win. When destruction stops, the good ones win.
 * Implement day & night.
 * Implement winter & summer.
+* Magical objects. They appear randomly. Ex: beer barrel, drunk for 3 hours.
+* Nature events. Random: volcano, tsunami...
+* Magic spells.
  
 ### Victory conditions
 
