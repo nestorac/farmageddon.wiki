@@ -92,6 +92,13 @@ The eras of cartoons are typically classified as follows:
 
 We should define different units, the basics and tags that modify their stats.
 
+## Unit types
+
+1. Infantry
+2. Chivalry
+3. Archers
+4. Wizards
+
 For example, chivalry modifies the basic unit so it runs faster.
 
 # Stats
