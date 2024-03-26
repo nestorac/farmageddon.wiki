@@ -54,6 +54,8 @@ It's funny, with a simple gameplay.
 * There are some stars in space layer that sometimes fall and leave a useful object on the ground.
 * Difficulty can be adjusted with "entropy" parameter.
 * "Good" factions build, "bad" factions destroy. As an extreme, when everything is destroyed, the bad ones win. When destruction stops, the good ones win.
+* Implement day & night.
+* Implement winter & summer.
  
 ### Victory conditions
 
