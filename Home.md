@@ -1,6 +1,7 @@
 # TODO
 
 * We have to state clear that the basic unit in this game is a formation, containing many units.
+* We should manipulate the action bar, to modify the order of actions.
 
 # Features
 
