@@ -130,8 +130,8 @@ Move: to the front quadrant. Attack: to the front quadrant. If not, it's a rotat
 
 ## Random
 
-We hide things. We give advantage to the worst player, surreptitiously.
-
+We hide things: stats, delivered damage... We give advantage to the worst player, surreptitiously. We don't want a completely random/deterministic game. We want players use intuition and strategy.
+Once the campaign is over, we unlock the game to offer full customization to players.
 
 ## Terrains
 
