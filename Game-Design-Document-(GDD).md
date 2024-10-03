@@ -124,9 +124,18 @@ For example, chivalry modifies the basic unit so it runs faster.
 * Confused
 * Poisoned
 
+## Actions
+
+Move: to the front quadrant. Attack: to the front quadrant. If not, it's a rotation. Each one consumes an action.
+
+## Random
+
+We hide things. We give advantage to the worst player, surreptitiously.
+
+
 ## Terrains
 
-Some terrains give different benefits to the units on them. For example, a hill can give advantage to the archers and be easier to defend. They can also be difficult to surpass.
+Some terrains give different benefits to the units on them. For example, a hill can give advantage to the archers and be easier to defend. They can also be difficult to surpass. Some random events, like volcanos, asteroids, clouds, rain, sun, ice, hot, cold...
 
 ### What is the theme?
 
