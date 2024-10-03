@@ -127,6 +127,7 @@ For example, chivalry modifies the basic unit so it runs faster.
 ## Actions
 
 Move: to the front quadrant. Attack: to the front quadrant. If not, it's a rotation. Each one consumes an action.
+We cannot measure, so if we want to attack, we have to guess the distance, and we can fail.
 
 ## Random
 
