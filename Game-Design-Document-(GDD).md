@@ -59,6 +59,11 @@ It's funny, with a simple gameplay.
 * Magical objects. They appear randomly. Ex: beer barrel, drunk for 3 hours.
 * Nature events. Random: volcano, tsunami...
 * Magic spells.
+* Opportunity attack: if we move our unit near to some enemy unit, the enemy unit can attack us once "for free".
+
+## Maps
+
+Maps are not flat, there are hills and rivers, etc. When "climbing", we run slower and attack less. When descending, the opposite.
  
 ### Victory conditions
 
