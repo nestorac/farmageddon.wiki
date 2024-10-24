@@ -5,7 +5,7 @@
 
 # Return to basic
 
-We take out all the unnecessary stuff, we focus on the basic: enjoy a game where we test our strategies. The strategy is an abstract concept, it's not deterministic like in chess. It's not always fair, it's just: strategy. We let the computer do all the boring calculations, we are presented position analysis, movement markers... let's say, the game helps us focus on strategy.
+We take out all the unnecessary stuff, we focus on the basic: enjoy a game where we test our strategies. The strategy is an abstract concept, it's not deterministic like in chess. It's not always fair, it's just: strategy. We let the computer do all the boring calculations, we are presented position analysis, movement markers... let's say, the game helps us focus on strategy. AI analysis can help us improve our strategy.
 
 # Features
 
