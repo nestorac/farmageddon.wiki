@@ -3,6 +3,10 @@
 * We have to state clear that the basic unit in this game is a formation, containing many units.
 * We should manipulate the action bar, to modify the order of actions.
 
+# Return to basic
+
+We take out all the unnecessary stuff, we focus on the basic: enjoy a game where we test our strategies. The strategy is an abstract concept, it's not deterministic like in chess. It's not always fair, it's just: strategy.
+
 # Features
 
 * Movement is not limited, there are no cells, you can move an amount of meters.
