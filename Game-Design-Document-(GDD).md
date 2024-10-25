@@ -104,10 +104,10 @@ We should define different units, the basics and tags that modify their stats.
 
 ## Unit types
 
-1. Creation (blue)
-2. Destruction (red)
-3. Resurrection (white)
-4. Death (black)
+1. Creation (blue) (they win when everything is not ruins)
+2. Destruction (red) (they win when everything are ruins)
+3. Resurrection (white) (they win when all the units are alive)
+4. Death (black) (they win when all the units are dead)
 
 1. Infantry (pigs)
 2. Chivalry (penguins)
