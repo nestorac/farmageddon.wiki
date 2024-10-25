@@ -105,15 +105,15 @@ We should define different units, the basics and tags that modify their stats.
 ## Unit types
 
 1. Creation (blue) (they win when everything is not ruins)
-2. Destruction (red) (they win when everything are ruins)
-3. Resurrection (white) (they win when all the units are alive)
-4. Death (black) (they win when all the units are dead)
+1. Destruction (red) (they win when everything are ruins)
+1. Resurrection (white) (they win when all the units are alive)
+1. Death (black) (they win when all the units are dead)
 
 1. Infantry (pigs)
-2. Chivalry (penguins)
-3. Archers (spiders)
-4. Flying (bats)
-5. Wizards (ducks)
+1. Chivalry (penguins)
+1. Archers (spiders)
+1. Flying (bats)
+1. Wizards (ducks)
 
 For example, chivalry modifies the basic unit so it runs faster.
 
