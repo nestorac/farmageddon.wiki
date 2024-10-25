@@ -104,10 +104,16 @@ We should define different units, the basics and tags that modify their stats.
 
 ## Unit types
 
-1. Infantry
-2. Chivalry
-3. Archers
-4. Wizards
+1. Creation (blue)
+2. Destruction (red)
+3. Resurrection (white)
+4. Death (black)
+
+1. Infantry (pigs)
+2. Chivalry (penguins)
+3. Archers (spiders)
+4. Flying (bats)
+5. Wizards (ducks)
 
 For example, chivalry modifies the basic unit so it runs faster.
 
