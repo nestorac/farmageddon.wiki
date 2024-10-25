@@ -102,13 +102,14 @@ The eras of cartoons are typically classified as follows:
 
 We should define different units, the basics and tags that modify their stats.
 
-## Unit types
+## Factions
 
 1. Creation (blue) (they win when everything is not ruins)
 1. Destruction (red) (they win when everything are ruins)
 1. Resurrection (white) (they win when all the units are alive)
 1. Death (black) (they win when all the units are dead)
 
+## Unit types
 
 1. Infantry (pigs)
 1. Chivalry (penguins)
